@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "id": "C001",
+      "title": "Statistical significance versus practical significance",
+      "claim": "A statistically significant result does not necessarily imply a meaningful or practically important effect.",
+      "keywords": ["statistical", "significance", "sample", "effect", "p-value", "power"],
+      "source_ref": "C001: Statistical versus practical significance",
+      "summary": "Hypothesis tests can detect small effects in large samples even when the effect is not practically relevant."
+    },
+    {
+      "id": "C002",
+      "title": "Correlation is not causation",
+      "claim": "An observed association can be caused by confounding, reverse causality, or selection bias.",
+      "keywords": ["correlation", "caus", "association", "confound", "bias", "observational"],
+      "source_ref": "C002: Correlation versus causation",
+      "summary": "A relationship between variables does not establish that one variable causes another."
+    },
+    {
+      "id": "C003",
+      "title": "External validity and generalization",
+      "claim": "Results from a narrow sample or setting may not transfer to a broader population.",
+      "keywords": ["general", "population", "sample", "context", "setting", "transfer", "external"],
+      "source_ref": "C003: External validity",
+      "summary": "Study populations and settings constrain how broadly findings can be applied."
+    },
+    {
+      "id": "C004",
+      "title": "Measurement validity",
+      "claim": "A measure may be unreliable or may not measure the construct it is intended to represent.",
+      "keywords": ["measure", "measurement", "survey", "metric", "valid", "reliab", "construct"],
+      "source_ref": "C004: Measurement validity",
+      "summary": "Instrument quality and construct validity can undermine interpretation."
+    },
+    {
+      "id": "C005",
+      "title": "Selection bias",
+      "claim": "The people or records in a dataset may differ systematically from the population of interest.",
+      "keywords": ["selection", "sample", "missing", "dropout", "represent", "dataset", "particip"],
+      "source_ref": "C005: Selection bias",
+      "summary": "Non-random inclusion or missingness can make estimates systematically different."
+    },
+    {
+      "id": "C006",
+      "title": "Reproducibility and replication",
+      "claim": "One result can fail to reproduce under a new sample, implementation, or analysis.",
+      "keywords": ["reproduc", "replic", "robust", "method", "implementation", "sensitivity"],
+      "source_ref": "C006: Reproducibility",
+      "summary": "A finding should be checked against alternative specifications and independent samples."
+    }
+  ]
+}

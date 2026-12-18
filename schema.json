@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thesis Killer Analysis",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["claim", "objections", "experiment_48h", "human_checkpoint"],
+  "properties": {
+    "claim": {"type": "string", "minLength": 1},
+    "objections": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "reason", "source_ref", "verified"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1},
+          "source_ref": {"type": "string", "minLength": 1},
+          "verified": {"type": "boolean"}
+        }
+      }
+    },
+    "experiment_48h": {"type": "string", "minLength": 1},
+    "human_checkpoint": {
+      "type": "string",
+      "enum": ["pending", "approved", "rejected", "edited"]
+    }
+  }
+}
